@@ -96,7 +96,7 @@
     For more information contact me via:
 </h3>
 <p align="center">
-    <a href="mailto:didac.fernandez.monedero@gmail.com" >
+    <a href="mailto:didac.fernandez9gmail.com" >
         <img align="center" alt="difermon09 | Gmail" width="26px" src="./assets/logos/gmail.svg" />
     </a> &nbsp;&nbsp;
     <a href="https://www.linkedin.com/in/didacfernandezmonedero" target="_blank">
